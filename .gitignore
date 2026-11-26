@@ -1,0 +1,9 @@
+# segreti OAuth e dati della casella: mai in git
+credentials*.json
+client_secret*.json
+token.json
+data/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
